@@ -1,0 +1,182 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+NSW:wght@100..400&family=Playwrite+AU+QLD:wght@100..400&display=swap');
+
+h1{
+    font-size: 70px;
+  font-family: "Playwrite AU NSW", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: weight;
+  display: flex;
+  justify-content: center;
+}
+body{
+    background-color:powderblue;
+    display: flex;
+    justify-content: center;
+}
+.android{
+    /* border: 2px solid black; */
+    height: 600px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:skyblue;
+}   
+.head{
+    /* border: 2px solid black; */
+    height: 160px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    background-color:blueviolet;
+    border-radius: 500px 500px 0px 0px;
+}
+.lefteye{
+    border: 2px solid white;
+    height: 15px;
+    width: 15px;
+    background-color: whitesmoke;
+    border-radius: 50px 50px 50px 50px;
+    margin-bottom: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.righteye{
+    border: 2px solid white;
+    height: 15px;
+    width: 15px;
+    background-color: whitesmoke;
+    border-radius: 50px 50px 50px 50px;
+    margin-bottom: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.center{
+    margin-top: 10px;
+    /* border: 2px solid black; */
+    height: 230px;
+    width: 200px;
+    background-color: blueviolet;
+    border-radius:0px 0px 90px 90px;
+}
+.lefthand{
+    /* border: 2px solid black; */
+    margin-top: 30px;
+    margin-right: 10px;
+    height: 130px;
+    width: 30px;
+    background-color: blueviolet;
+    border-radius: 20px;
+}
+.righthand{
+    /* border: 2px solid black; */
+    margin-top: 30px;
+    margin-left: 10px;
+    height: 130px;
+    width: 30px;
+    background-color: blueviolet;
+    border-radius: 20px;
+}
+.body{
+    display:flex;
+    animation: body1;
+    
+}
+.leg{
+    display: flex;
+}
+.leftleg{
+    /* border: 2px solid black; */
+    margin: -45px;
+    margin-right: 40px;
+    height: 130px;
+    width: 30px;
+    background-color: blueviolet;
+    border-radius:15px 15px 20px 20px;
+}
+.rightleg{
+    /* border: 2px solid black; */
+    margin: -45px;
+    margin-left: 10px;
+    height: 130px;
+    width: 30px;
+    background-color:blueviolet;
+    border-radius:15px 15px 20px 20px;
+}
+.robot:hover .head{
+    animation: width 900ms ease infinite;
+
+}
+@keyframes width {
+    from{width:200px}
+    to{
+    width:280px}
+}
+.robot:hover .lefteye{
+    animation: leye 900ms infinite;
+}
+@keyframes leye {
+    0%{transform: translate(0px);}
+    100%{transform: translate(-30px);}
+}
+.robot:hover .righteye{
+    animation: reye 900ms infinite;
+}
+@keyframes reye {
+    0%{transform:translate(0px);}
+    100%{transform:translate(-30px);}
+}
+.robot:hover .center{
+    animation:body1 1.5s infinite;
+}
+@keyframes body1 {
+    0%{
+        transform: rotate(0deg);
+        border-radius: 60px;
+    }
+    50%{
+        transform: rotate(180deg);
+        border-radius:60px;
+    }
+    100%{
+        transform: rotate(360deg);
+        border-radius: 60px;
+    }
+}
+.robot:hover .lefthand{
+    animation:lefthand 1.5s infinite ease-in-out;
+    transform-origin:top center;
+}
+@keyframes lefthand {
+    0%,50%,100%{transform: rotate(0deg);}
+    25%,75%{transform:rotate(90deg)}
+    
+}
+.robot:hover .righthand{
+    animation:righthand 1.5s infinite ease-in-out;
+    transform-origin:top center;
+}
+@keyframes righthand {
+    0%,50%,100%{transform: rotate(0deg);}
+    25%,75%{transform: rotate(-90deg);}
+}
+.robot:hover .leftleg{
+    animation: leftleg 2s infinite ease-in-out;
+    transform-origin:top center;
+}
+@keyframes leftleg {
+    0%,50%,100%{transform: rotate(0deg)}
+    25%,75%{transform:rotate(35deg)}
+}
+.robot:hover .rightleg{
+    animation: rightleg 2s infinite ease-in-out;
+    transform-origin:top center;
+}
+@keyframes rightleg {
+    0%,50%,100%{transform: rotate(0deg)}
+    25%,75%{transform:rotate(-35deg)}
+}
